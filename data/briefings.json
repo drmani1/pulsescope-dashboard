@@ -1,7 +1,24 @@
 {
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-06",
   "timezone": "Asia/Kolkata",
   "items": [
+    {
+      "id": "pubmed-43140043",
+      "date": "2026-12-06",
+      "category": "tech",
+      "region": "Global",
+      "country": "International",
+      "company": "Shah VN",
+      "title": "Newly indexed wearable research: Over-the-Counter Continuous Glucose Monitoring in People Without Diabetes: What Should We Expect?",
+      "summary": "A publication titled 'Over-the-Counter Continuous Glucose Monitoring in People Without Diabetes: What Should We Expect?' was found in the U.S. National Library of Medicine's PubMed index. Journal: Journal of diabetes science and technology; publication date as listed: 2026 Dec 4. This is bibliographic discovery only; methods, results, peer-review status and medical claims have not been independently evaluated.",
+      "impact": "Research lead for founders: examine the original study, accuracy, sample size and real-world validation before drawing product conclusions.",
+      "status": "New PubMed-indexed research lead. NOT FDA approval, EU CE marking or confirmed clinical benefit.",
+      "source": "U.S. National Library of Medicine · PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140043/",
+      "priority": "low",
+      "tag": "PubMed research discovery · requires appraisal",
+      "firstSeen": "2026-12-06"
+    },
     {
       "id": "pubmed-43138435",
       "date": "2026-12-05",
