@@ -1,7 +1,41 @@
 {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "timezone": "Asia/Kolkata",
   "items": [
+    {
+      "id": "pubmed-43147670",
+      "date": "2026-12-08",
+      "category": "tech",
+      "region": "Global",
+      "country": "International",
+      "company": "Zhou X",
+      "title": "Newly indexed wearable research: Fiber-Based Noncontact Sensors: Toward Next-Generation Imperceptible Wearables.",
+      "summary": "A publication titled 'Fiber-Based Noncontact Sensors: Toward Next-Generation Imperceptible Wearables.' was found in the U.S. National Library of Medicine's PubMed index. Journal: ACS nano; publication date as listed: 2026 Dec 7. This is bibliographic discovery only; methods, results, peer-review status and medical claims have not been independently evaluated.",
+      "impact": "Research lead for founders: examine the original study, accuracy, sample size and real-world validation before drawing product conclusions.",
+      "status": "New PubMed-indexed research lead. NOT FDA approval, EU CE marking or confirmed clinical benefit.",
+      "source": "U.S. National Library of Medicine · PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43147670/",
+      "priority": "low",
+      "tag": "PubMed research discovery · requires appraisal",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "pubmed-43147153",
+      "date": "2026-12-08",
+      "category": "tech",
+      "region": "Global",
+      "country": "International",
+      "company": "Kumar L",
+      "title": "Newly indexed wearable research: Sustainable microwave-assisted synthesis and rheological engineering of screen-printable graphene inks for flexible wearable devices.",
+      "summary": "A publication titled 'Sustainable microwave-assisted synthesis and rheological engineering of screen-printable graphene inks for flexible wearable devices.' was found in the U.S. National Library of Medicine's PubMed index. Journal: Materials horizons; publication date as listed: 2026 Dec 7. This is bibliographic discovery only; methods, results, peer-review status and medical claims have not been independently evaluated.",
+      "impact": "Research lead for founders: examine the original study, accuracy, sample size and real-world validation before drawing product conclusions.",
+      "status": "New PubMed-indexed research lead. NOT FDA approval, EU CE marking or confirmed clinical benefit.",
+      "source": "U.S. National Library of Medicine · PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43147153/",
+      "priority": "low",
+      "tag": "PubMed research discovery · requires appraisal",
+      "firstSeen": "2026-12-08"
+    },
     {
       "id": "pubmed-43143420",
       "date": "2026-12-07",
