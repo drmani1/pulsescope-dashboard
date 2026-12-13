@@ -1,7 +1,41 @@
 {
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-13",
   "timezone": "Asia/Kolkata",
   "items": [
+    {
+      "id": "pubmed-43177777",
+      "date": "2026-12-13",
+      "category": "tech",
+      "region": "Global",
+      "country": "International",
+      "company": "Trawley S",
+      "title": "Newly indexed wearable research: Do Continuous Glucose Monitoring Displays Meet Minimum In-Vehicle Legibility Recommendations? A Conformance Audit at Driver Viewing Distances.",
+      "summary": "A publication titled 'Do Continuous Glucose Monitoring Displays Meet Minimum In-Vehicle Legibility Recommendations? A Conformance Audit at Driver Viewing Distances.' was found in the U.S. National Library of Medicine's PubMed index. Journal: Journal of diabetes science and technology; publication date as listed: 2026 Dec 11. This is bibliographic discovery only; methods, results, peer-review status and medical claims have not been independently evaluated.",
+      "impact": "Research lead for founders: examine the original study, accuracy, sample size and real-world validation before drawing product conclusions.",
+      "status": "New PubMed-indexed research lead. NOT FDA approval, EU CE marking or confirmed clinical benefit.",
+      "source": "U.S. National Library of Medicine · PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43177777/",
+      "priority": "low",
+      "tag": "PubMed research discovery · requires appraisal",
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "pubmed-43172269",
+      "date": "2026-12-13",
+      "category": "tech",
+      "region": "Global",
+      "country": "International",
+      "company": "Oh BH",
+      "title": "Newly indexed wearable research: Wearable exoskeleton-assisted gait training in an elderly patient with cardiac arrest-related ICU-acquired weakness: A case report.",
+      "summary": "A publication titled 'Wearable exoskeleton-assisted gait training in an elderly patient with cardiac arrest-related ICU-acquired weakness: A case report.' was found in the U.S. National Library of Medicine's PubMed index. Journal: Medicine; publication date as listed: 2026 Dec 11. This is bibliographic discovery only; methods, results, peer-review status and medical claims have not been independently evaluated.",
+      "impact": "Research lead for founders: examine the original study, accuracy, sample size and real-world validation before drawing product conclusions.",
+      "status": "New PubMed-indexed research lead. NOT FDA approval, EU CE marking or confirmed clinical benefit.",
+      "source": "U.S. National Library of Medicine · PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43172269/",
+      "priority": "low",
+      "tag": "PubMed research discovery · requires appraisal",
+      "firstSeen": "2026-12-13"
+    },
     {
       "id": "pubmed-43171342",
       "date": "2026-12-12",
