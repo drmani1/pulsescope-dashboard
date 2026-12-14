@@ -1,7 +1,41 @@
 {
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-14",
   "timezone": "Asia/Kolkata",
   "items": [
+    {
+      "id": "pubmed-43181990",
+      "date": "2026-12-14",
+      "category": "tech",
+      "region": "Global",
+      "country": "International",
+      "company": "Chiappa GR",
+      "title": "Newly indexed wearable research: Semaglutide and Tirzepatide in Adults with Type 1 Diabetes: A Systematic Review and Single-Arm Meta-Analysis of Continuous Glucose Monitoring and Metabolic Outcomes.",
+      "summary": "A publication titled 'Semaglutide and Tirzepatide in Adults with Type 1 Diabetes: A Systematic Review and Single-Arm Meta-Analysis of Continuous Glucose Monitoring and Metabolic Outcomes.' was found in the U.S. National Library of Medicine's PubMed index. Journal: Diabetes technology & therapeutics; publication date as listed: 2026 Dec 13. This is bibliographic discovery only; methods, results, peer-review status and medical claims have not been independently evaluated.",
+      "impact": "Research lead for founders: examine the original study, accuracy, sample size and real-world validation before drawing product conclusions.",
+      "status": "New PubMed-indexed research lead. NOT FDA approval, EU CE marking or confirmed clinical benefit.",
+      "source": "U.S. National Library of Medicine · PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43181990/",
+      "priority": "low",
+      "tag": "PubMed research discovery · requires appraisal",
+      "firstSeen": "2026-12-14"
+    },
+    {
+      "id": "pubmed-43181121",
+      "date": "2026-12-14",
+      "category": "tech",
+      "region": "Global",
+      "country": "International",
+      "company": "Zou Z",
+      "title": "Newly indexed wearable research: Two-dimensional Ag(3)PO(4) film-based electrochemical biosensor for hydrogen peroxide detection.",
+      "summary": "A publication titled 'Two-dimensional Ag(3)PO(4) film-based electrochemical biosensor for hydrogen peroxide detection.' was found in the U.S. National Library of Medicine's PubMed index. Journal: Talanta; publication date as listed: 2026 Dec 12. This is bibliographic discovery only; methods, results, peer-review status and medical claims have not been independently evaluated.",
+      "impact": "Research lead for founders: examine the original study, accuracy, sample size and real-world validation before drawing product conclusions.",
+      "status": "New PubMed-indexed research lead. NOT FDA approval, EU CE marking or confirmed clinical benefit.",
+      "source": "U.S. National Library of Medicine · PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43181121/",
+      "priority": "low",
+      "tag": "PubMed research discovery · requires appraisal",
+      "firstSeen": "2026-12-14"
+    },
     {
       "id": "pubmed-43177777",
       "date": "2026-12-13",
