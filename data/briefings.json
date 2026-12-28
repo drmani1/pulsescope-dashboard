@@ -1,7 +1,41 @@
 {
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-28",
   "timezone": "Asia/Kolkata",
   "items": [
+    {
+      "id": "pubmed-43243943",
+      "date": "2026-12-28",
+      "category": "tech",
+      "region": "Global",
+      "country": "International",
+      "company": "Sakane N",
+      "title": "Newly indexed wearable research: Machine learning-based identification of impaired hypoglycemia awareness using continuous glucose monitoring metrics: The FGM-Japan Study.",
+      "summary": "A publication titled 'Machine learning-based identification of impaired hypoglycemia awareness using continuous glucose monitoring metrics: The FGM-Japan Study.' was found in the U.S. National Library of Medicine's PubMed index. Journal: Endocrine journal; publication date as listed: 2026 Dec 26. This is bibliographic discovery only; methods, results, peer-review status and medical claims have not been independently evaluated.",
+      "impact": "Research lead for founders: examine the original study, accuracy, sample size and real-world validation before drawing product conclusions.",
+      "status": "New PubMed-indexed research lead. NOT FDA approval, EU CE marking or confirmed clinical benefit.",
+      "source": "U.S. National Library of Medicine · PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43243943/",
+      "priority": "low",
+      "tag": "PubMed research discovery · requires appraisal",
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "pubmed-43243679",
+      "date": "2026-12-28",
+      "category": "tech",
+      "region": "Global",
+      "country": "International",
+      "company": "Kong S",
+      "title": "Newly indexed wearable research: Wearable ultrasound devices for assessing volume status and fluid responsiveness in adults: A systematic review.",
+      "summary": "A publication titled 'Wearable ultrasound devices for assessing volume status and fluid responsiveness in adults: A systematic review.' was found in the U.S. National Library of Medicine's PubMed index. Journal: European journal of radiology; publication date as listed: 2026 Dec 25. This is bibliographic discovery only; methods, results, peer-review status and medical claims have not been independently evaluated.",
+      "impact": "Research lead for founders: examine the original study, accuracy, sample size and real-world validation before drawing product conclusions.",
+      "status": "New PubMed-indexed research lead. NOT FDA approval, EU CE marking or confirmed clinical benefit.",
+      "source": "U.S. National Library of Medicine · PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43243679/",
+      "priority": "low",
+      "tag": "PubMed research discovery · requires appraisal",
+      "firstSeen": "2026-12-28"
+    },
     {
       "id": "pubmed-43243419",
       "date": "2026-12-27",

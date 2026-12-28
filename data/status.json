@@ -1,13 +1,13 @@
 {
-  "lastCheckedAtUTC": "2026-12-27T09:27:39Z",
-  "lastCheckedDateIST": "2026-12-27",
-  "addedThisCheck": 3,
-  "addedToday": 3,
-  "recordsInArchive": 196,
+  "lastCheckedAtUTC": "2026-12-28T10:24:11Z",
+  "lastCheckedDateIST": "2026-12-28",
+  "addedThisCheck": 2,
+  "addedToday": 2,
+  "recordsInArchive": 198,
   "sources": {
     "PubMed": {
       "status": "ok",
-      "newRecords": 3
+      "newRecords": 2
     },
     "FDA 510k": {
       "status": "ok",
